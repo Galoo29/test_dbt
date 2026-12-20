@@ -1,15 +1,33 @@
-Welcome to your new dbt project!
+Gaëlle ROGER
+[Adresse]
+[Code postal, ville]
+[Téléphone / e-mail]
+Identifiant client : [à compléter]
 
-### Using the starter project
+Fortuneo
+TSA 41707
+35917 Rennes CEDEX 9
 
-Try running the following commands:
-- dbt run
-- dbt test
+[Ville], le [date]
 
+**Lettre recommandée avec accusé de réception**
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+**Objet : clôture de l'ensemble de mes comptes et virement des soldes**
+
+Madame, Monsieur,
+
+Je soussignée, Gaëlle ROGER, vous demande de procéder à la clôture de l'ensemble des comptes ouverts à mon nom dans votre établissement, notamment :
+
+- Compte espèces n° 011706938540
+- Compte courant n° 011706938541
+
+Je vous remercie de virer la totalité des sommes restantes, y compris les éventuels intérêts, sur le compte ouvert à mon nom dont le RIB est joint à ce courrier.
+
+J'atteste sur l'honneur ne détenir ni carte bancaire ni chéquier Fortuneo, et n'avoir aucun paiement ou prélèvement en cours sur ces comptes.
+
+Je vous prie de m'adresser une confirmation écrite de la clôture de chaque compte et du virement des fonds.
+
+Veuillez agréer, Madame, Monsieur, mes salutations distinguées.
+
+[Signature]
+Gaëlle ROGER
